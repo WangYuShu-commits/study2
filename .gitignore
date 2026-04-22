@@ -1,0 +1,9 @@
+.idea/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# test artifacts
+report/
+test_report/
